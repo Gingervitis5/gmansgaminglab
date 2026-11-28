@@ -46,7 +46,7 @@ export const blogType = defineType({
             name: "isLatest",
             title: "Latest Blog",
             type: "boolean",
-            description: "Toggle to Lastest on or off",
+            description: "Toggle to Latest on or off",
             initialValue: true,
         }),
         defineField({

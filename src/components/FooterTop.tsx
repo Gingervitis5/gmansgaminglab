@@ -25,6 +25,13 @@ const data = [
         link: "https://www.instagram.com/gmansgaminglab/",
         iconSrc: "/images/Instagram.png", // Store only the path
         altText: "Pixel_Instagram"
+    },
+    {
+        title: "Check me out on Manapool!",
+        subtitle: "https://manapool.com/shop/gmansgaminglab",
+        link: "https://manapool.com/shop/gmansgaminglab",
+        iconSrc: "/images/Manapool.png", // Store only the path
+        altText: "Pixel_Manapool"
     }
 ];
 
